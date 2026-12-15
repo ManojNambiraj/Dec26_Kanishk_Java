@@ -6,7 +6,7 @@ public class Main {
 //    Arithmetic operators
 //       (+, -, *, /, %, ++, --)
 
-//        int a = 10;
+        int a = 10;
 //        int b = 5;
 
 //        System.out.println(a + b);
@@ -14,8 +14,8 @@ public class Main {
 //        System.out.println(a * b);
 //        System.out.println(a / b);
 //        System.out.println(a % b);
-//        a++;
-//        System.out.println(a);
+        a++;
+        System.out.println(a);
 //        a--;
 //        System.out.println(a);
 
@@ -68,8 +68,5 @@ public class Main {
 //        result = (age > 18) || (age > 35);
 //
 //        System.out.println(!result);
-
-
-
     }
 }
